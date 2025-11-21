@@ -2,7 +2,6 @@
 
 - 🔭 I’m currently working on laravel
 - 🌱 I’m currently learning react js
-- 🤔 I’m looking for help with ...
 - 💬 Ask me about laravel, magento
 
 <!--
